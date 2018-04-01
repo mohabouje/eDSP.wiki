@@ -1,5 +1,3 @@
-## Windowing
-
 Most digital signals are infinite, or sufficiently large that the dataset cannot be manipulated as a whole. In order to avoid these problems, engineers typically analyze small subsets of the total data, through a process called **windowing**.
 
 Application of a window to a dataset will **alter the spectral properties** of that dataset. Normally, all the data points outside the window are truncated and therefore assumed to be zero. *The cut-off points at the ends of the sample will introduce high-frequency components*.
