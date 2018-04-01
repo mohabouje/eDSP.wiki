@@ -8,11 +8,11 @@ An Digital Oscillator is an algorithm that produces a periodic oscillating signa
 ![Sine, square, triangle, and sawtooth waveforms](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/400px-Waveforms.svg.png)
 
 
-### Oscillators Module
+## Oscillators Module
 
 eDSP implements the different oscillators with the basic interface to work with the 'std::generate' function of the STL library. To enable the compilation of this module, please set the flag `COMPILE_OSCILLATORS_MODULE` to ON.
 
-#### Example usage
+### Example usage
 
 Generating a square wave with a length of 10 seconds with a central frequency of 500Hz sampled at 8000Hz.
 
