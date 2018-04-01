@@ -16,6 +16,8 @@ Then, we can pass our windowed signal into our system, $H(z)$ as usual:
 
 $\displaystyle {\hat {Y}(z)=\hat {X}(z)H(z)}$ 
 
+![](https://zone.ni.com/images/reference/en-XX/help/371361K-01/guid-12ee66d8-d6ba-4aab-9373-1a0e5a6347a6-help-web.png)
+
 eDSP integrate a set of the most common used windows that implements a simple interface to apply those operations. 
 
  - Hamming
@@ -35,7 +37,8 @@ eDSP integrate a set of the most common used windows that implements a simple in
  - Welch
 - Flat-Top
 
-***Example***: Apply a Hamming window to an input signal $x(n)$ and store it in a output signal $y(n)$:
+### Example of usage
+This example show how to apply a Hamming window to an input signal $x(n)$ and store the output in a signal $y(n)$:
 ```c++
 constexpr std::size_t size = 1024;
 auto x = std::vector<double>(size);
