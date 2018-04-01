@@ -5,7 +5,8 @@ An Digital Oscillator is an algorithm that produces a periodic oscillating signa
 * Triangle Oscillator: generates a triangular wave with frequency $F$ sampled at $F_s$. 
 * Sawtooth Oscillator: generates a sawtooth wave with frequency $F$ sampled at $F_s$.
 
-![Sine, square, triangle, and sawtooth waveforms](https://upload.wikimedia.org/wikipedia/commons/thumb###/7/77/Waveforms.svg/400px-Waveforms.svg.png)
+![Sine, square, triangle, and sawtooth waveforms](https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Waveforms.svg/400px-Waveforms.svg.png)
+
 
 ### Oscillators Module
 
