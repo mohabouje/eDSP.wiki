@@ -18,7 +18,8 @@ $\displaystyle {\hat {Y}(z)=\hat {X}(z)H(z)}$
 
 ![](https://zone.ni.com/images/reference/en-XX/help/371361K-01/guid-12ee66d8-d6ba-4aab-9373-1a0e5a6347a6-help-web.png)
 
-eDSP integrate a set of the most common used windows that implements a simple interface to apply those operations. 
+## Windowing Module
+eDSP integrates a set of the most common used windows with a simple interface to apply those operations. Those are the list of the available windows:
 
  - Hamming
  - Hanning
@@ -35,7 +36,9 @@ eDSP integrate a set of the most common used windows that implements a simple in
  - Triangular
  - Tukey
  - Welch
-- Flat-Top
+ - Flat-Top
+
+To enable the compilation of this module, please enable the flag `COMPILE_WINDOWING_MODULE` in the compilation configuration.
 
 ### Example of usage
 This example show how to apply a Hamming window to an input signal $x(n)$ and store the output in a signal $y(n)$:
