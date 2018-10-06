@@ -70,3 +70,16 @@ sudo make uninstall
 
 ### Compilation flags
 
+*eDSP* allows a flexible configuration of the library via different compilation flags. 
+
+| Compilation Flag           | Default | Description                                                  |
+| -------------------------- | ------- | ------------------------------------------------------------ |
+| `BUILD_TESTS`              | `ON`    | If `ON` enables the compilation of the different tests.      |
+| `BUILD_TOOLS`              | `ON`    | If `ON`enables the compilation of the different command line tools. |
+| `BUILD_DOCS`               | `OFF`   | If `ON` generates the `Doxygen` documentation.               |
+| `BUILD_EXAMPLES`           | `OFF`   | If `ON` compiles the different examples.                     |
+| `BUILD_BINDINGS`           | `OFF`   | If `ON`generates the binding for the Python and JavaScript languages. |
+| `ENABLE_OPTIMIZATIONS`     | `ON`    | For performance reasons, if `ON` enables all the optimizations flags. |
+| `ENABLE_WARNINGS`          | `ON`    | For test reasons, if `ON`enables all the compiler warnings.  |
+| `ENABLE_DEBUG_INFORMATION` | `OFF`   | For performance reasons, if `ON`exports the required symbols for using external tools like `valgrind` or `clang`. |
+
