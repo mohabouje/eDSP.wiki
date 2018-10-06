@@ -1,0 +1,106 @@
+# Modules
+
+Those are the list of available modules with the integrated features that are implemented or scheduled to be. All of those features will be wrapped in to a Python & JavaScript binding to allow an easy with third party tools.
+
+- [x] Pre-Processing Techniques
+  - [x] Amplifier
+  - [x] Clipper
+  - [x] Mixer
+  - [x] Normalizer
+  - [x] Resampler
+  - [x] Search
+  - [x] Lin-space
+  - [x] Log-space
+  - [x] Padder
+  - [x] Normalizer
+  - [ ] Frame Cutter
+  - [ ] Splitter
+- [x] Implementing basic discrete transforms
+  - [x] DFT : Discrete Fourier Transform
+  - [x] DCT: Discrete Cosine Transform
+  - [x] Discrete Hilbert Transform
+  - [x] Discrete Hartley Transform
+- [ ] Digital Filters
+  - [x] FIR : Finite Impulse Response filter
+  - [x] IIR : Infinite Impulse Response filter
+  - [x] Biquad
+  - [x] Biquad Cascade
+  - [x] Butterworth Filters
+  - [x] Chebishev I && Chebishev II Filters
+  - [ ] Elliptic Filters
+  - [ ] Legendre Filters
+  - [ ] Bessel Filters
+  - [x] RBJ Filters
+  - [x] Udo Zolzer Filters
+  - [x] Moving Average Filter
+  - [x] Moving Median Filter
+  - [x] Moving RMS Filter
+- [x] Windowing 
+  - [x] Bartlett
+  - [x] Blackman
+  - [x] Flat-Top
+  - [x] Hamming
+  - [x] Hanning
+  - [x] Triangular
+  - [x] Blackman - Harris
+  - [x] Blackman - Nuttal
+  - [x] Bartlett - Hann
+  - [ ] Kaiser
+  - [ ] Gauss
+- [x] Implement basic oscillators
+  - [x] Sinusoidal oscillator
+  - [x] Square oscillator
+  - [x] Triangular oscillator
+  - [x] Sawtooth oscillator
+- [ ] Spectral
+  - [x] Auto Correlation
+  - [x] Cross Correlation
+  - [x] Convolution
+  - [x] Spectrum
+  - [x] Cepstrum
+  - [ ] LPC: Linear Predictive Coefficients
+  - [ ] Cepstral LPC
+  - [ ] Filter Banks
+    - [ ] Mel Filter Banks
+    - [ ] Bark Filter Banks
+    - [ ] Gamma Tone Filter Banks
+    - [ ] ERB Filter Banks
+- [x] Statistical Properties
+  - [x] Histogram
+  - [x] Mean
+  - [x] Geometric Mean
+  - [x] Harmonic Mean
+  - [x] Generalized Mean
+  - [x] Centroid
+  - [x] Crest
+  - [x] Entropy
+  - [x] Flatness
+  - [x] RMS
+  - [x] RSSQ
+  - [x] Peak
+  - [x] Min/Max
+  - [x] Moment
+  - [x] Variance
+  - [x] Skewness
+  - [x] Kurtosis
+  - [x] Covariance
+- [ ] Modulation
+  - [ ] AM
+  - [ ] FM
+  - [ ] PSK
+  - [ ] DPSK
+  - [ ] QAM
+  - [ ] GMSK
+  - [ ] FDMA
+  - [ ] TCM
+- [x] String Utils
+  - [x] To Upper
+  - [x] To Lower
+  - [x] Split
+  - [x] Join
+  - [x] Trim
+- [x] Tools
+  - [x] DC Removal
+  - [x] De-Emphasis
+  - [x] Pre-Emphasis
+  - [x] Envelope Follower
