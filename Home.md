@@ -1,3 +1,5 @@
+
+
 # What is eDSP?
 
 *eDSP* (easy Digital Signal Processing) is a digital signal processing framework written in modern C++ that implements some of the common functions and algorithms frequently used in digital signal processing, audio engineering & telecommunications systems.
@@ -17,11 +19,12 @@ Got it! Excellent question! There are plenty of established DSP frameworks for C
 - Aims to be **cross-platform**
 - Supports modern **C++11/14/17 features**
 - Integrates bindings for different languages: **Python and JavaScript**
-- Focuses in  
 
 ### What platforms are supported?
 
-*eDSP* relies in a modern C++ compiler and some standard [third-party dependencies]().  The idea is to build a framework compatible with most of the modern platform with the minimum modifications. Those are the supported platforms:
+*eDSP* relies in a modern C++ compiler and some standard [third-party dependencies](https://github.com/mohabouje/eDSP/wiki/Dependencies).  The idea is to build a framework compatible with most of the modern platforms with the minimum modifications. 
+
+ Those are the supported platforms:
 
 - Linux, FreeBSD, OpenBSD, Solaris, AIX
 - Windows (msvc 2013+, cygwin)
@@ -49,7 +52,7 @@ eDSP is organized in different modules. Each module integrates different related
 
 **Note:** *eDSP is a framework under construction. Some features are scheduled for future development.*
 
-Please check the official [doc]() or the list of [available features]() to find a detailed information of each module. 
+Please check the official [doc]() or the list of [available features](https://github.com/mohabouje/eDSP/wiki/Modules) to find a detailed information of each module. 
 
-
+### 
 

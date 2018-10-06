@@ -15,7 +15,7 @@ If you want to install the library and make it accessible to all resources in yo
 
 2. Build the library
 
-   The build system uses CMake. The procedure is standard for CMake builds:
+   Before starting, please install the different [dependencies](https://github.com/mohabouje/eDSP/wiki/Dependencies ).  The build system uses CMake. The procedure is standard for CMake builds:
 
    ```bash
    mkdir build	
@@ -27,12 +27,6 @@ If you want to install the library and make it accessible to all resources in yo
    The user can enable/disable the different packages independently, probably the easy way to do so by using [ccmake](https://cmake.org/cmake/help/v3.0/manual/ccmake.1.html). More details about *easyDSP* configuration options are located in the [User Documentation](https://github.com/mohabouje/eDSP/blob/master).
 
 3. Building the tests
-
-   Before starting, please install the different dependencies. We recommend the usage of your default package manager. For instance, on Debian:
-
-   ```bash
-   sudo apt-get install libfftw3-dev libsamplerate0-dev libaudiofile-dev libsndfile1-dev
-   ```
 
    Source code validation is a critical step. To run all the test, use:
 
@@ -73,3 +67,6 @@ If you want to install the library and make it accessible to all resources in yo
 ```bash
 sudo make uninstall
 ```
+
+### Compilation flags
+

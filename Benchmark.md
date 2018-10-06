@@ -12,9 +12,5 @@ make bench
 make compare
 ```
 
-### How fast is eDSP?
 
-
-
-### Improving the performance
 
