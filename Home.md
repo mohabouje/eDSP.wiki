@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://github.com/mohabouje/eDSP/blob/master/logo.svg"/>
+</p>
 
 # What is eDSP?
 

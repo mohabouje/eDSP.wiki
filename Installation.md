@@ -68,6 +68,10 @@ If you want to install the library and make it accessible to all resources in yo
 sudo make uninstall
 ```
 
+## Performance
+
+Using compiler optimizations for eDSP is *strongly recommended*. Using the unoptimized library is order of magnitude slower than the version using `-O3` flag on the different test computers.
+
 ### Compilation flags
 
 *eDSP* allows a flexible configuration of the library via different compilation flags. 
