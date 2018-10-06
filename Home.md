@@ -1,9 +1,6 @@
 <p align="center">
   <img src="https://github.com/mohabouje/eDSP/blob/master/logo.svg"/>
 </p>
-
-# What is eDSP?
-
 *eDSP* (easy Digital Signal Processing) is a digital signal processing framework written in modern C++ that implements some of the common functions and algorithms frequently used in digital signal processing, audio engineering & telecommunications systems.
 
 It aims to provide efficient and streamlined base calculations while at the same time having a straightforward and easy-to-use interface similar to another numeric language like [MATLAB](https://www.mathworks.com/products/matlab.html). The library integrates a C++ and Python interfaces and supports Windows, Linux, Mac OS, iOS and Android. 
@@ -54,7 +51,7 @@ eDSP is organized in different modules. Each module integrates different related
 
 **Note:** *eDSP is a framework under construction. Some features are scheduled for future development.*
 
-Please check the official [doc]() or the list of [available features](https://github.com/mohabouje/eDSP/wiki/Modules) to find a detailed information of each module. 
+Please check the official [doc](https://mohabouje.github.io/eDSP) or the list of [available features](https://github.com/mohabouje/eDSP/wiki/Modules) to find a detailed information of each module. 
 
 ### 
 
