@@ -87,3 +87,25 @@ Using compiler optimizations for eDSP is *strongly recommended*. Using the unopt
 | `ENABLE_WARNINGS`          | `ON`    | For test reasons, if `ON`enables all the compiler warnings.  |
 | `ENABLE_DEBUG_INFORMATION` | `OFF`   | For performance reasons, if `ON`exports the required symbols for using external tools like `valgrind` or `clang`. |
 
+#### Configure the default logger library
+
+| Flag         | Default | Description                                            |
+| ------------ | ------- | ------------------------------------------------------ |
+| `USE_SPDLOG` | `ON`    | If `ON` uses the library SpdLog as the default logger. |
+
+#### Configure the default encoding/decoding library
+
+*eDSP* integrates different implementation and integration with third--party tools. This is the list of available encoder/decoder implementations.
+
+| Flag            | Default | Description                                                  |
+| --------------- | ------- | ------------------------------------------------------------ |
+| `USE_AUDIOFILE` | `ON`    | If `ON` uses the library AudioFormat as the default library to decode/encode audio files. |
+| `USE_SNDFILE`   | `OFF`   | If `ON` uses the library SndFile as the default library to decode/encode audio files. |
+
+#### Configure the default FFT library
+
+| Flag          | Default | Description                                                  |
+| ------------- | ------- | ------------------------------------------------------------ |
+| `USE_FFTW`    | `ON`    | If `ON` uses the library FFTW to compute the different transforms. |
+| `USE_KISSFFT` | `OFF`   | If `ON` uses the library KISS FFT to compute the different transforms. |
+| `USE_AFFT`    | `OFF`   | If `ON` uses the library Apple Accelerated FFT to compute the different transforms. |

@@ -4,16 +4,16 @@ The *eDSP* project is a header-only library that relies on a **C++14** compiler 
 
 However some features relies in other packages for performance reasons. Those are the list of external tools dependencies:
 
-| Library                                                 | Dependencies | Description                                                  |
-| ------------------------------------------------------- | ------------ | ------------------------------------------------------------ |
-| [libfftw](http://www.fftw.org/)                         | Spectral     | Integrates one of the fastest FFT implementations.           |
-| [libsamplerate](http://www.mega-nerd.com/SRC/)          | Codec        | Integrates an efficient re-sampling algorithm.               |
-| [libaudiofile](https://audiofile.68k.org/)              | Codec        | Integrates an efficient decoder/encoder for different audio formats. |
-| [libsndfile](http://www.mega-nerd.com/libsndfile/)      | Codec        | Integrates an efficient  decoder/encoder for different audio formats. |
-| [libgtest-dev](https://github.com/google/googletest)    | Test         | Integrates a simple and modern framework for testing.        |
-| [libbenchmark](https://github.com/google/benchmark)     | Benchmark    | Integrates a simple and modern framework for benchmarking.   |
-| [LibYAML](http://pyyaml.org/wiki/LibYAML)               | IO           | YAML files input/output                                      |
-| [TagLib](http://developer.kde.org/~wheeler/taglib.html) | MIR          | Reading audio meta-data tags.                                |
+| Library                                                 | License  | Dependencies | Description                                                  |
+| ------------------------------------------------------- | -------- | ------------ | ------------------------------------------------------------ |
+| [libfftw](http://www.fftw.org/)                         | GPL      | Spectral     | Integrates one of the fastest FFT implementations.           |
+| [libsamplerate](http://www.mega-nerd.com/SRC/)          | BSD 2-c  | Codec        | Integrates an efficient re-sampling algorithm.               |
+| [libaudiofile](https://audiofile.68k.org/)              | LGPL     | Codec        | Integrates an efficient decoder/encoder for different audio formats. |
+| [libsndfile](http://www.mega-nerd.com/libsndfile/)      | LGPL     | Codec        | Integrates an efficient  decoder/encoder for different audio formats. |
+| [libgtest-dev](https://github.com/google/googletest)    | BSD 3-c  | Test         | Integrates a simple and modern framework for testing.        |
+| [libbenchmark](https://github.com/google/benchmark)     | Apache 2 | Benchmark    | Integrates a simple and modern framework for benchmarking.   |
+| [LibYAML](http://pyyaml.org/wiki/LibYAML)               | MIT      | IO           | YAML files input/output                                      |
+| [TagLib](http://developer.kde.org/~wheeler/taglib.html) | Mozilla  | MIR          | Reading audio meta-data tags.                                |
 
 ### Installing dependencies on Linux
 
@@ -30,4 +30,22 @@ For the installation of the different packages, we recommend the usage of the [H
 ```bash
 brew install libyaml fftw libsamplerate libtag limaudiofile libsndfile
 ```
+
+# Third-Party source code
+
+*eDSP* relies on a  **C++14** compiler. There are plenty of cool features not integrated in the standard or developed in latest versions. To keep the compatibility while at the same time provide efficient and modern features, *eDSP* uses some third-party files. Check this table for details:
+
+| File                                                         | License | Description                                                  |
+| ------------------------------------------------------------ | ------- | ------------------------------------------------------------ |
+| [nonstd/variant.hpp](https://github.com/martinmoene/variant-lite) | BSL 1.0 | Implementation of the C++17 `std::variant` compatible with older compilers. |
+| [nonstd/optional.hpp](https://github.com/martinmoene/optional-lite) | BSL 1.0 | Implementation of the C++17 `std::optional` compatible with older compilers. |
+| [nonstd/expected.hpp](https://github.com/martinmoene/expected-lite) | BSL 1.0 | *expected lite* is a single-file header-only library for objects that either represent a valid value or an error that you can pass by value. |
+| [nonstd/span.hpp](https://github.com/martinmoene/expected-lite) | BSL 1.0 | The class template `span` describes an object that can refer to a contiguous sequence of objects with the first element of the sequence at position zero. |
+| [nonstd/any.hpp](https://github.com/martinmoene/any-lite)    | BSL 1.0 | Implementation of the C++17 `std::any` compatible with older compilers. |
+| [nonstd/string_view.hpp](https://github.com/martinmoene/string_view-lite) | BSL 1.0 | Implementation of the C++17 `std::string_view` compatible with older compilers. |
+| [nonstd/ring_buffer](https://github.com/martinmoene/ring-span-lite) | BSL 1.0 | **ring-span lite** is a single-file header-only library to represent a circular buffer view on a container. |
+|                                                              |         |                                                              |
+|                                                              |         |                                                              |
+
+
 
