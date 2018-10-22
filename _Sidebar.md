@@ -7,6 +7,7 @@
 * [Feature Engineering][features]
 * [Examples][examples]
 * [Benchmark][benchmark]
+* [Acknowledge](acknowledge)
 * [License][license]
 
 [home]: https://github.com/mohabouje/eDSP/wiki/Home
@@ -17,4 +18,6 @@
 [features]: https://github.com/mohabouje/eDSP/wiki/Features
 [examples]: https://github.com/mohabouje/eDSP/wiki/Examples
 [benchmark]: https://github.com/mohabouje/eDSP/wiki/Benchmark
+[acknowledge]: https://github.com/mohabouje/eDSP/wiki/Acknowledge
 [license]: https://github.com/mohabouje/eDSP/wiki/License
+
